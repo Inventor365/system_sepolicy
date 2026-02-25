@@ -30,4 +30,7 @@
     wallet_prop
     anomaly_detector_service
     uprobestats_service
+    devicesettings_app
+    settingslib_prop
+    sysfs_htsr
   ))

@@ -41,4 +41,7 @@
     virtualizationmanager_exec
     wifi_mainline_supplicant_service
     wifi_usd_service
+    devicesettings_app
+    settingslib_prop
+    sysfs_htsr
   ))

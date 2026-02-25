@@ -92,4 +92,7 @@
     zoned_block_device
     future_pm_prop
     vfio_device
+    devicesettings_app
+    settingslib_prop
+    sysfs_htsr
   ))

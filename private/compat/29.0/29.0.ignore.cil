@@ -127,4 +127,8 @@
     vendor_service_contexts_file
     vendor_socket_hook_prop
     vendor_socket_hook_prop
-    virtual_ab_prop))
+    virtual_ab_prop
+    devicesettings_app
+    settingslib_prop
+    sysfs_htsr
+  ))

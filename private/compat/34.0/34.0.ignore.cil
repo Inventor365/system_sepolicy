@@ -53,4 +53,7 @@
     enable_16k_pages_prop
     proc_cgroups
     media_quality_service
+    devicesettings_app
+    settingslib_prop
+    sysfs_htsr
   ))

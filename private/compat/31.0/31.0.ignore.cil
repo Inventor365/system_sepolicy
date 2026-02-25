@@ -49,4 +49,7 @@
     vendor_vm_file
     vendor_vm_data_file
     virtual_device_service
+    devicesettings_app
+    settingslib_prop
+    sysfs_htsr
   ))
