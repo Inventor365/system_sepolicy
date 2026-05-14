@@ -93,6 +93,7 @@
     future_pm_prop
     vfio_device
     devicesettings_app
+    mosey_app
     settingslib_prop
     sysfs_htsr
   ))

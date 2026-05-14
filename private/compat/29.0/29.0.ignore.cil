@@ -129,6 +129,7 @@
     vendor_socket_hook_prop
     virtual_ab_prop
     devicesettings_app
+    mosey_app
     settingslib_prop
     sysfs_htsr
   ))

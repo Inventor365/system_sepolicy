@@ -158,6 +158,7 @@
     wifi_key
     zygote_config_prop
     devicesettings_app
+    mosey_app
     settingslib_prop
     sysfs_htsr
   ))

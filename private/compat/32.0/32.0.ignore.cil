@@ -84,6 +84,7 @@
     virtual_device_service
     wallpaper_effects_generation_service
     devicesettings_app
+    mosey_app
     settingslib_prop
     sysfs_htsr
 ))
